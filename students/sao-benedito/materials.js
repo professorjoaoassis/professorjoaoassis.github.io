@@ -27,6 +27,7 @@ window.SB = {
   ],
   materials: [
     // { grade: '8ano', kind: 'project', title: 'Trabalho bimestral: My City', desc: 'Leia as instruções com atenção.', file: 'files/8ano/trabalho-bimestral.pdf', posted: '2026-10-27', due: '2026-11-10' },
+    { grade: '6ano', kind: 'guide', title: 'Guia de estudos: prova final (recuperação)', desc: 'Resumo dos conteúdos do 3º e do 4º bimestre, exercícios e gabarito.', file: 'files/6ano/guia-prova-final-6ano.pdf', posted: '2026-11-26' },
     { grade: '6ano', kind: 'guide', title: 'Estudo dirigido: prova do 4º bimestre', desc: 'Resumo, exercícios e gabarito para estudar para a prova.', file: 'files/6ano/estudo-dirigido-6ano-4bim.pdf', posted: '2026-11-07' },
     { grade: '7ano', kind: 'guide', title: 'Estudo dirigido: prova do 4º bimestre', desc: 'Resumo, exercícios e gabarito para estudar para a prova.', file: 'files/7ano/estudo-dirigido-7ano-4bim.pdf', posted: '2026-11-07' },
     { grade: '8ano', kind: 'guide', title: 'Estudo dirigido: prova do 4º bimestre', desc: 'Resumo, exercícios e gabarito para estudar para a prova.', file: 'files/8ano/estudo-dirigido-8ano-4bim.pdf', posted: '2026-11-07' },
